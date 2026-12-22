@@ -20,7 +20,7 @@
 </head>
 <body>
   <h1>PepX — Privacy Policy</h1>
-  <p class="muted">Last updated: October 28, 2026</p>
+  <p class="muted">Last updated: December 22, 2026</p>
 
   <p>
     PepX ("the app", "we", "us") is a personal peptide and health tracking app.
@@ -34,8 +34,8 @@
     inventory, body metrics, photos, notes, bloodwork, and journal entries — is
     stored <strong>locally on your device</strong> in an on-device database. We
     do not upload, sell, or have access to this data. It never leaves your device
-    except where you explicitly choose to share it (e.g. exporting a report or
-    syncing with Apple Health).
+    except where you explicitly choose to share it (e.g. exporting a report,
+    syncing with Apple Health, or writing it in a bug report).
   </p>
 
   <h2>Apple Health (HealthKit)</h2>
@@ -52,21 +52,51 @@
     payment data is processed.
   </p>
 
-  <h2>Anonymous analytics</h2>
+  <h2>Anonymous analytics (only if you say yes)</h2>
   <p>
-    To understand which features are used and improve the app, PepX collects
-    <strong>anonymous, aggregated usage analytics</strong> via
-    <a href="https://posthog.com/privacy">PostHog</a>. This is configured to be
-    non-identifying:
+    PepX can send anonymous usage analytics, which help us understand which
+    features are used and improve the app. This is <strong>off by default</strong>.
+    Nothing is sent unless you turn on <em>Share Usage Data</em> at the
+    end of the initial setup or later in <em>More → Privacy</em>. The app works the
+    same either way. You can turn it off at any time in the same place: the app
+    stops sending immediately and discards anything not sent yet.
   </p>
+  <p>If you turn it on, the app sends to
+    <a href="https://posthog.com/privacy">PostHog</a>, our analytics provider, on
+    servers in the United States:</p>
   <ul>
-    <li>No name, email, peptide names, dosages, weights, or other personal/health
-        content is ever sent — event properties pass through a strict allowlist.</li>
-    <li>No persistent device identifier is stored; the session identifier is
-        regenerated on each app launch.</li>
-    <li>Geolocation from IP is disabled, and we do not track you across other apps
-        or websites.</li>
+    <li>When the app is opened, which screens you visit, and for how long.</li>
+    <li>Which features you use. For example, that a dose was logged, but never
+        which peptide or how much.</li>
+    <li>Basic technical information: app version, device type and model, system
+        version, screen size, language, and time zone.</li>
   </ul>
+  <p>It is set up so that it does not identify you:</p>
+  <ul>
+    <li>Your name, email, peptide names, dosages, weights, photos, and notes are
+        never included.</li>
+    <li>Events carry a random identifier that is not stored on your device and
+        changes each time the app is launched.</li>
+    <li>As with any internet connection, PostHog's servers receive your IP address,
+        but we disable using it to work out your location.</li>
+  </ul>
+  <p>
+    App versions released before the date at the top of this page sent these
+    analytics without asking first. Updating the app turns them off until you
+    choose to turn them on.
+  </p>
+
+  <h2>Bug reports and feature requests</h2>
+  <p>
+    If you send us a bug report or feature request from the app, we receive what
+    you write, the screenshot and email address if you choose to add them, and
+    your app version, platform, and app language. Reports are delivered to and
+    stored in our private workspace on
+    <a href="https://discord.com/privacy">Discord</a>, and the app contacts Discord
+    to check their status. We use them only to fix problems, consider requests,
+    and reply to you. Deleting a report in the app does not delete the copy we
+    received; email us and we will delete it.
+  </p>
 
   <h2>What we never collect</h2>
   <ul>
@@ -77,10 +107,11 @@
 
   <h2>Your control &amp; deletion</h2>
   <p>
-    You can permanently delete all of your data at any time from
-    <em>Settings → Privacy → Clear All Data</em>, which removes the on-device
-    database, photos, scheduled notifications, and any HealthKit samples written
-    by PepX. Uninstalling the app also removes all locally stored data.
+    <em>More → Privacy → Clear All Data</em> permanently deletes your protocols,
+    doses, inventory, photos, weight entries, check-ins, side effects, bloodwork,
+    and scheduled reminders from the app. To remove everything the app stores on
+    your device, including your profile and settings, uninstall the app. Entries
+    PepX wrote to Apple Health stay there until you delete them in the Health app.
   </p>
 
   <h2>Children</h2>
